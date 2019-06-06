@@ -9,7 +9,8 @@
     Spring提供的AbstractRoutingDataSource实现多数据源切换,具体使用这里就不说了,
     可以自行google,这里简单过一下基本原理.
     典型的用法是:
-      利用aop拦截service的方法调用,然后根据方法上设置的dbType来选择初始化好的dataSource实例,然后赋值给db层即可.
+      利用aop拦截service的方法调用,然后根据方法上设置的dbType来选择初始化好的dataSource实例,
+      然后赋值给db层即可.
     存在的问题是:
       手动在方法上设置使用哪个dataSource,当我们的db架构是读写分离时,使用起来很麻烦.
 
